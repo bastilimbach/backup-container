@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1
-FROM alpine:3.24
+FROM alpine:3.25
 
 LABEL org.opencontainers.image.title="backup-container" \
       org.opencontainers.image.description="mbsync, vdirsyncer and pimsync bundled for scheduled mail/contacts/calendar backups" \
